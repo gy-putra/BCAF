@@ -1,0 +1,7 @@
+**/foo:         To ignore /foo, a/foo, a/b/foo, and more other files with /foo
+*.log:          To ignore all .log files
+config.js:      To ignore the config.js file in the current directory
+ 
+/mtk/           To ignore the whole folder
+*.zip           To ignore all .zip files
+/mtk/do.c       To ignore a specified file
